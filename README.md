@@ -58,38 +58,6 @@ Diseño de una arquitectura robusta para la comunicación con aplicaciones móvi
 
 ---
 
-## 🔧 Instalación Local
-
-1.  **Clonar Repositorio**
-    ```bash
-    git clone https://github.com/tu-usuario/epp-control-system.git
-    cd epp-control-system
-    ```
-
-2.  **Instalar dependencias**
-    ```bash
-    composer install
-    npm install && npm run build
-    ```
-
-3.  **Configurar entorno**
-    ```bash
-    cp .env.example .env
-    php artisan key:generate
-    ```
-
-4.  **Base de Datos**
-    ```bash
-    php artisan migrate --seed
-    ```
-
-5.  **Correr servidor**
-    ```bash
-    php artisan serve
-    ```
-
----
-
 ## 📄 Licencia
 
 Este proyecto es software de código abierto distribuido bajo la licencia [MIT](https://opensource.org/licenses/MIT) (o licencia personalizada según prefieras).
